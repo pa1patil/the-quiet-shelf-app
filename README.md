@@ -24,3 +24,4 @@ first, then add it again — iPhones cache the old icon.
 ## Android
 
 Open the link in Chrome and tap **Install app** / **Add to Home screen**.
+Deployment check: 2026-12-31
