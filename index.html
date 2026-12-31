@@ -95,15 +95,15 @@
   /* ---------- App shell ---------- */
   .topbar{
     position:sticky; top:0; z-index:20; display:flex; align-items:center; gap:.5rem;
-    padding:.7rem .8rem; background:rgba(247,243,232,.92); backdrop-filter:blur(8px);
+    padding:calc(.7rem + env(safe-area-inset-top,0px)) .8rem .7rem; background:rgba(247,243,232,.92); backdrop-filter:blur(8px);
     border-bottom:1px solid var(--line);
   }
-  .topbar img{width:36px; height:36px; border-radius:10px}
-  .topbar .name{font-family:Georgia,serif; font-weight:700; color:var(--green); font-size:1.05rem; line-height:1.1}
+  .topbar img{width:32px; height:32px; flex:0 0 auto; border-radius:10px}
+  .topbar .name{font-family:Georgia,serif; font-weight:700; color:var(--green); font-size:.98rem; line-height:1.1}
   .topbar .sub{font-size:.74rem; color:var(--muted); white-space:nowrap}
   .topbar .name{white-space:nowrap}
-  .role-pill{margin-left:auto; background:var(--sage-soft); color:var(--green); font-size:.75rem; font-weight:800; letter-spacing:.04em; text-transform:uppercase; padding:.35rem .65rem; border-radius:999px}
-  .logout{white-space:nowrap; background:none; border:0; color:var(--muted); font-weight:700; font-size:.88rem; min-height:40px; padding:.4rem 0}
+  .role-pill{flex:0 0 auto; margin-left:auto; background:var(--sage-soft); color:var(--green); font-size:.68rem; font-weight:800; letter-spacing:.04em; text-transform:uppercase; padding:.32rem .5rem; border-radius:999px}
+  .logout{flex:0 0 auto; white-space:nowrap; background:none; border:0; color:var(--muted); font-weight:700; font-size:.88rem; min-height:40px; padding:.4rem 0}
   main{flex:1; padding:1.1rem 1rem calc(6.2rem + max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)))}
   .greet{font-size:1.55rem; margin-bottom:.15rem}
   .section{margin-top:1.35rem}
